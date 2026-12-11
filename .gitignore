@@ -1,0 +1,7 @@
+# 8cgq-54ed00
+*.log
+Thumbs.db
+*.tsbuildinfo
+*.luac
+node_modules/
+# ps8k-fe0f
