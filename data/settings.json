@@ -1,0 +1,15 @@
+{
+  "build": "8cgq-54ed00",
+  "stack": [
+    "lua",
+    "typescript",
+    "javascript"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 494,
+  "rev": "34r4-7627"
+}
